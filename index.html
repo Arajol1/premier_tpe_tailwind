@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<!-- ce site est celui de l'etudiant ngounou dzukou randy matricule:24S01067 -->
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>arajol commerce</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<style>
+    *{
+        -webkit-transition: .2s linear;
+    }
+</style>
+<body class="bg-gray-50">
+    <nav class="bg-white shadow-lg sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="flex justify-between items-center h-16">
+
+                <div class="flex items-center">
+                    <div class="text-2xl font-bold text-blue-600">Arajol shop</div>
+                </div>
+
+                <!-- Menu Desktop -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#" class="text-gray-700 hover:text-blue-600 font-medium transition duration-300">Accueil</a>
+                    <a href="#" class="text-gray-700 hover:text-blue-600 font-medium transition duration-300">Services</a>
+                    <a href="#" class="text-gray-700 hover:text-blue-600 font-medium transition duration-300">À propos</a>
+                    <a href="#" class="text-gray-700 hover:text-blue-600 font-medium transition duration-300">Contact</a>
+                    
+                    <!-- Boutons -->
+                    <div class="flex items-center space-x-4 ml-4">
+                        <button class="text-gray-700 hover:text-blue-600 font-medium transition duration-300">
+                            <a href="loading.html">Connexion</a>
+                        </button>
+                        <button  class="bg-blue-500 text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition duration-300">
+                           <a href="inscrire.html">S'inscrire</a>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Bouton Menu Mobile -->
+                <div class="md:hidden">
+                    <button id="menu-btn" class="text-gray-700 hover:text-blue-600 focus:outline-none">
+                        <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <!-- menu pour les mobiles -->
+            <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-200">
+                <div class="px-2 pt-2 pb-3 space-y-1">
+                    <a href="#" class="block px-3 py-2 text-gray-700 hover:text-blue-600 hover:bg-gray-50 rounded-md font-medium">Accueil</a>
+                    <a href="#" class="block px-3 py-2 text-gray-700 hover:text-blue-600 hover:bg-gray-50 rounded-md font-medium">Services</a>
+                    <a href="#" class="block px-3 py-2 text-gray-700 hover:text-blue-600 hover:bg-gray-50 rounded-md font-medium">À propos</a>
+                    <a href="#" class="block px-3 py-2 text-gray-700 hover:text-blue-600 hover:bg-gray-50 rounded-md font-medium">Contact</a>
+                    
+                    <div class="border-t border-gray-200 pt-4 pb-3">
+                        <button class="block w-full text-left px-3 py-2 text-gray-700 hover:text-blue-600 hover:bg-gray-50 rounded-md font-medium mb-2">
+                            <a href="loading.html">Connexion</a>
+                        </button>
+                        <button class="block w-full text-left px-3 py-2 bg-blue-600 text-white hover:bg-blue-700 rounded-md font-medium">
+                            <a href="inscrire.html">S'inscrire</a>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- le reste de ma page -->
+    <main class="max-w-7xl mx-auto px-4 py-8">
+        <div class="presentation bg-gray-100 p-4 flex w-full h-80">
+            <div class="h-full w-2/3 flex flex-col justify-between">
+                <span class="text-2xl text-green-600">Bienvenue dans le meilleur site de vente ✨🤩</span>
+                <span class="font-bold text-2xl"> une grande variete de produit a des prix completeents dingues et un service-clients qualifies et bienveillants qui vous accompagne des l'achat de votre produit jusqu'a sa reception </span>
+                <span>Lorem ipsum dolor sit amet consectetur adipisicing elit. Omnis unde dolores temporibus hic quam debitis tenetur harum nemo.</span>
+                <button class="bg-green-500 w-64 h-10 rounded-md font-bold text-white hover:bg-black">ouvrir un panier</button>
+            </div>
+            <div>
+                <img class="h-full" src="ressources/b3c440c201899b056e832057eac26233.png" alt="">
+            </div>
+        </div>
+        <h1 class="text-3xl font-bold text-gray-500 py-2">Ce dont tu as besoin</h1>
+        <div class="grid gap-4 grid-cols-2 md:grid-cols-4 xs:grid-cols-1">
+            <!-- les differents articles et leurs informations -->
+            <div class=" bg-gray-200 h-70 w-64 px-2 py-2 rounded-md ">
+                <div class="w-full h-40 bg-red-500">
+                    <img class="h-full w-full" src="ressources/0f3cf7a179132666d5f99e79cee28fef.jpg" alt="">
+                </div>
+                <div>
+                    <h2 class="font-bold">chausssure TW3AK</h2>
+                    <h3>15000 FCFA</h3>
+                </div>
+                <div class=" justify-between flex">
+                    <button class="h-8 w-40 hover:text-blue-500 hover:bg-white text-white bg-green-500 text-xs border-black border- rounded-md">ajouter au panier</button>
+                    <button class=" h-8 w-40 hover:bg-black hover:text-white bg-white text-xs text-black border-black  rounded-md mx-2">acheter maintenant</button>
+                </div>
+            </div>
+            <div class=" bg-gray-200  h-70 w-64 px-2 py-2 rounded-md ">
+                <div class="w-full h-40 bg-red-500">
+                    <img class="h-full w-full" src="ressources/1871b9c7ddf13540accca11957479ef3.jpg" alt="">
+                </div>
+                <div>
+                    <h2 class="font-bold">Pantalon catac</h2>
+                    <h3>6000 FCFA</h3>
+                </div>
+                <div class=" justify-between flex">
+                    <button class="h-8 w-40 hover:text-blue-500 hover:bg-white text-white bg-green-500 text-xs border-black border- rounded-md">ajouter au panier</button>
+                    <button class=" h-8 w-40 hover:bg-black hover:text-white bg-white text-xs text-black border-black  rounded-md mx-2">acheter maintenant</button>
+                </div>
+            </div>
+            <div class=" bg-gray-200 h-70 w-64 px-2 py-2 rounded-md ">
+                <div class="w-full h-40 bg-red-500">
+                    <img class="h-full w-full" src="ressources/1b9b243beef8cfb68bc7117a889eb991.jpg" alt="">
+                </div>
+                <div>
+                    <h2 class="font-bold">HP elitebook 432</h2>
+                    <h3>520000 FCFA</h3>
+                </div>
+                <div class=" justify-between flex">
+                    <button class="h-8 w-40 hover:text-blue-500 hover:bg-white text-white bg-green-500 text-xs border-black border- rounded-md">ajouter au panier</button>
+                    <button class=" h-8 w-40 hover:bg-black hover:text-white bg-white text-xs text-black border-black  rounded-md mx-2">acheter maintenant</button>
+                </div>
+            </div>
+            <div class=" bg-gray-200 h-70 w-64 px-2 py-2 rounded-md ">
+                <div class="w-full h-40 bg-red-500">
+                    <img class="h-full w-full" src="ressources/25b9831c748b9af40ba25b98725b8d0b.jpg" alt="">
+                </div>
+                <div>
+                    <h2 class="font-bold">airpods full max</h2>
+                    <h3>10000 FCFA</h3>
+                </div>
+                <div class=" justify-between flex">
+                    <button class="h-8 w-40 hover:text-blue-500 hover:bg-white text-white bg-green-500 text-xs border-black border- rounded-md">ajouter au panier</button>
+                    <button class=" h-8 w-40 hover:bg-black hover:text-white bg-white text-xs text-black border-black  rounded-md mx-2">acheter maintenant</button>
+                </div>
+            </div>
+            <div class=" bg-gray-200 h-70 w-64 px-2 py-2 rounded-md ">
+                <div class="w-full h-40 bg-red-500">
+                    <img class="h-full w-full" src="ressources/26956047ba0c1bb84046e3c85a623a9b.jpg" alt="">
+                </div>
+                <div>
+                    <h2 class="font-bold">Drone leviathan</h2>
+                    <h3>520000 FCFA</h3>
+                </div>
+                <div class=" justify-between flex">
+                    <button class="h-8 w-40 hover:text-blue-500 hover:bg-white text-white bg-green-500 text-xs border-black border- rounded-md">ajouter au panier</button>
+                    <button class=" h-8 w-40 hover:bg-black hover:text-white bg-white text-xs text-black border-black  rounded-md mx-2">acheter maintenant</button>
+                </div>
+            </div>
+            <div class=" bg-gray-200 h-70 w-64 px-2 py-2 rounded-md ">
+                <div class="w-full h-40 bg-red-500">
+                 <img class="h-full w-full" src="ressources/2861f7036f9883ddd9c2c832baf84b75.jpg" alt="">
+                </div>
+                <div>
+                    <h2 class="font-bold">drone amsterdam</h2>
+                    <h3>1200000 FCFA</h3>
+                </div>
+                <div class=" justify-between flex">
+                    <button class="h-8 w-40 hover:text-blue-500 hover:bg-white text-white bg-green-500 text-xs border-black border- rounded-md">ajouter au panier</button>
+                    <button class=" h-8 w-40 hover:bg-black hover:text-white bg-white text-xs text-black border-black  rounded-md mx-2">acheter maintenant</button>
+                </div>
+            </div>
+            <div class=" bg-gray-200 h-70 w-64 px-2 py-2 rounded-md ">
+                <div class="w-full h-40 bg-red-500">
+                    <img class="h-full w-full" src="ressources/3af3550798b52f03dcaf472a683eeac1.jpg" alt="">
+                </div>
+                <div>
+                    <h2 class="font-bold">smart pro</h2>
+                    <h3>20000 FCFA</h3>
+                </div>
+                <div class=" justify-between flex">
+                    <button class="h-8 w-40 hover:text-blue-500 hover:bg-white text-white bg-green-500 text-xs border-black border- rounded-md">ajouter au panier</button>
+                    <button class=" h-8 w-40 hover:bg-black hover:text-white bg-white text-xs text-black border-black  rounded-md mx-2">acheter maintenant</button>
+                </div>
+            </div>
+            <div class=" bg-gray-200 h-70 w-64 px-2 py-2 rounded-md ">
+                <div class="w-full h-40 bg-red-500">
+                    <img class="h-full w-full" src="ressources/46720dacf89fe86096d7157cddbf7ff8.jpg" alt="">
+                </div>
+                <div>
+                    <h2 class="font-bold">T-shirt hugo boss</h2>
+                    <h3>5000 FCFA</h3>
+                </div>
+                <div class=" justify-between flex">
+                    <button class="h-8 w-40 hover:text-blue-500 hover:bg-white text-white bg-green-500 text-xs border-black border- rounded-md">ajouter au panier</button>
+                    <button class=" h-8 w-40 hover:bg-black hover:text-white bg-white text-xs text-black border-black  rounded-md mx-2">acheter maintenant</button>
+                </div>
+            </div>
+            <div class=" bg-gray-200 h-70 w-64 px-2 py-2 rounded-md ">
+                <div class="w-full h-40 bg-red-500">
+                    <img class="h-full w-full" src="ressources/57625d8c8aad3e9e62c14bb452fdee28.jpg" alt="">
+                </div>
+                <div>
+                    <h2 class="font-bold">etui air-pods nounous</h2>
+                    <h3>5000 FCFA</h3>
+                </div>
+                <div class=" justify-between flex">
+                    <button class="h-8 w-40 hover:text-blue-500 hover:bg-white text-white bg-green-500 text-xs border-black border- rounded-md">ajouter au panier</button>
+                    <button class=" h-8 w-40 hover:bg-black hover:text-white bg-white text-xs text-black border-black  rounded-md mx-2">acheter maintenant</button>
+                </div>
+            </div>
+        </div>
+        <h1 class="text-2xl font-bold text-gray-500 m-4">Nos articles les plus commandés</h1>
+        <div class="grid gap-4 grid-cols-2 md:grid-cols-4 xs:grid-cols-1">
+            <div class=" bg-gray-200 h-70 w-64 px-2 py-2 rounded-md ">
+                <div class="w-full h-40 bg-red-500">
+                    <img class="h-full w-full" src="ressources/6243d4c1fe61a9495a4b011615dfc077.jpg" alt="">
+                </div>
+                <div>
+                    <h2 class="font-bold">chaussette stockolm</h2>
+                    <h3>2000 FCFA</h3>
+                </div>
+                <div class=" justify-between flex">
+                    <button class="h-8 w-40 hover:text-blue-500 hover:bg-white text-white bg-green-500 text-xs border-black border- rounded-md">ajouter au panier</button>
+                    <button class=" h-8 w-40 hover:bg-black hover:text-white bg-white text-xs text-black border-black  rounded-md mx-2">acheter maintenant</button>
+                </div>
+            </div>
+            <div class=" bg-gray-200 h-70 w-64 px-2 py-2 rounded-md ">
+                <div class="w-full h-40 bg-red-500">
+                    <img class="h-full w-full" src="ressources/8ea1f08f7d8cb6fc398a7d57aec706c4.jpg" alt="">
+                </div>
+                <div>
+                    <h2 class="font-bold">tablette huawei</h2>
+                    <h3>420000 FCFA</h3>
+                </div>
+                <div class=" justify-between flex">
+                    <button class="h-8 w-40 hover:text-blue-500 hover:bg-white text-white bg-green-500 text-xs border-black border- rounded-md">ajouter au panier</button>
+                    <button class=" h-8 w-40 hover:bg-black hover:text-white bg-white text-xs text-black border-black  rounded-md mx-2">acheter maintenant</button>
+                </div>
+            </div>
+            <div class=" bg-gray-200 h-70 w-64 px-2 py-2 rounded-md ">
+                <div class="w-full h-40 bg-red-500">
+                    <img class="h-full w-full" src="ressources/8f1e5c3df585baba581f76033a26c1fc.jpg" alt="">
+                </div>
+                <div>
+                    <h2 class="font-bold">Ordi hp supra</h2>
+                    <h3>374000 FCFA</h3>
+                </div>
+                <div class=" justify-between flex">
+                    <button class="h-8 w-40 hover:text-blue-500 hover:bg-white text-white bg-green-500 text-xs border-black border- rounded-md">ajouter au panier</button>
+                    <button class=" h-8 w-40 hover:bg-black hover:text-white bg-white text-xs text-black border-black  rounded-md mx-2">acheter maintenant</button>
+                </div>
+            </div>
+            <div class=" bg-gray-200 h-70 w-64 px-2 py-2 rounded-md ">
+                <div class="w-full h-40 bg-red-500">
+                    <img class="h-full w-full" src="ressources/9146182b99a02eeabb6b08bdeef39b3e.jpg" alt="">
+                </div>
+                <div>
+                    <h2 class="font-bold">Smart watch pro 2</h2>
+                    <h3>55000 FCFA</h3>
+                </div>
+                <div class=" justify-between flex">
+                    <button class="h-8 w-40 hover:text-blue-500 hover:bg-white text-white bg-green-500 text-xs border-black border- rounded-md">ajouter au panier</button>
+                    <button class=" h-8 w-40 hover:bg-black hover:text-white bg-white text-xs text-black border-black  rounded-md mx-2">acheter maintenant</button>
+                </div>
+            </div>
+            <div class=" bg-gray-200 h-70 w-64 px-2 py-2 rounded-md ">
+                <div class="w-full h-40 bg-red-500">
+                    <img class="h-full w-full" src="ressources/afeca62fa934f6b7309c074752f0d9b5.jpg" alt="">
+                </div>
+                <div>
+                    <h2 class="font-bold">Casque philippe</h2>
+                    <h3>5000 FCFA</h3>
+                </div>
+                <div class=" justify-between flex">
+                    <button class="h-8 w-40 hover:text-blue-500 hover:bg-white text-white bg-green-500 text-xs border-black border- rounded-md">ajouter au panier</button>
+                    <button class=" h-8 w-40 hover:bg-black hover:text-white bg-white text-xs text-black border-black  rounded-md mx-2">acheter maintenant</button>
+                </div>
+            </div>
+            <div class=" bg-gray-200 h-70 w-64 px-2 py-2 rounded-md ">
+                <div class="w-full h-40 bg-red-500">
+                    <img class="h-full w-full" src="ressources/db3758547ec2f2c822f82d8277a5564d.jpg" alt="">
+                </div>
+                <div>
+                    <h2 class="font-bold">La paire des paires</h2>
+                    <h3>1.200.000 FCFA</h3>
+                </div>
+                <div class=" justify-between flex">
+                    <button class="h-8 w-40 hover:text-blue-500 hover:bg-white text-white bg-green-500 text-xs border-black border- rounded-md">ajouter au panier</button>
+                    <button class=" h-8 w-40 hover:bg-black hover:text-white bg-white text-xs text-black border-black  rounded-md mx-2">acheter maintenant</button>
+                </div>
+            </div>
+        </div>    
+    </main>
+    <footer class="bg-gray-900 text-gray-300 py-10 mt-10">
+    <div class="max-w-7xl mx-auto px-6 md:px-12 grid grid-cols-1 md:grid-cols-4 gap-8">
+
+        <!-- Logo & description -->
+        <div>
+        <h2 class="text-2xl font-bold text-blue-500 mb-3">Arajol shop</h2>
+        <p class="text-sm">
+            Votre boutique en ligne préférée pour des produits de qualité au meilleur prix. 
+            Livraison rapide et service client disponible 7j/7.
+        </p>
+        </div>
+
+        <!-- Liens rapides -->
+        <div>
+        <h3 class="text-lg font-semibold text-white mb-3">Liens utiles</h3>
+        <ul class="space-y-2">
+            <li><a href="#" class="hover:text-blue-400 transition">Accueil</a></li>
+            <li><a href="#" class="hover:text-blue-400 transition">Boutique</a></li>
+            <li><a href="#" class="hover:text-blue-400 transition">Promotions</a></li>
+            <li><a href="#" class="hover:text-blue-400 transition">Contact</a></li>
+        </ul>
+        </div>
+
+        <!-- Informations -->
+        <div>
+        <h3 class="text-lg font-semibold text-white mb-3">Informations</h3>
+        <ul class="space-y-2">
+            <li><a href="#" class="hover:text-blue-400 transition">À propos</a></li>
+            <li><a href="#" class="hover:text-blue-400 transition">Conditions générales</a></li>
+            <li><a href="#" class="hover:text-blue-400 transition">Confidentialité</a></li>
+            <li><a href="#" class="hover:text-blue-400 transition">FAQ</a></li>
+        </ul>
+        </div>
+
+        <!-- les Contacts -->
+        <div>
+        <h3 class="text-lg font-semibold text-white mb-3">Contact</h3>
+        <ul class="space-y-2 text-sm">
+            <li><i class="bi bi-geo-alt-fill text-pink-400 mr-2"></i> Douala, Cameroun</li>
+            <li><i class="bi bi-envelope-fill text-pink-400 mr-2"></i> contact@Arajolshop.com</li>
+            <li><i class="bi bi-telephone-fill text-pink-400 mr-2"></i> +237 6 72 30 19 88</li>
+        </ul>
+        </div>
+
+    </div>
+
+    <hr class="border-gray-700 my-8">
+
+    <!-- le bas du footer -->
+    <div class="max-w-7xl mx-auto px-6 md:px-12 flex flex-col md:flex-row items-center justify-between text-sm">
+        <p>© 2025 <span class="text-blue-400 font-semibold">Arajol shop</span> — Tous droits réservés.</p>
+        <div class="flex space-x-5 mt-3 md:mt-0">
+        <a href="#" class="hover:text-pink-400"><i class="bi bi-facebook text-xl"></i></a>
+        <a href="#" class="hover:text-pink-400"><i class="bi bi-instagram text-xl"></i></a>
+        <a href="#" class="hover:text-pink-400"><i class="bi bi-twitter-x text-xl"></i></a>
+        <a href="#" class="hover:text-pink-400"><i class="bi bi-whatsapp text-xl"></i></a>
+        </div>
+    </div>
+    </footer>
+    <script>
+        // Gestion du menu mobile
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+            
+            // Changer l'icône du menu
+            const icon = menuBtn.querySelector('svg');
+            if (mobileMenu.classList.contains('hidden')) {
+                icon.innerHTML = '<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>';
+            } else {
+                icon.innerHTML = '<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>';
+            }
+        });
+
+        // Fermer le menu en cliquant à l'extérieur
+        document.addEventListener('click', (e) => {
+            if (!menuBtn.contains(e.target) && !mobileMenu.contains(e.target)) {
+                mobileMenu.classList.add('hidden');
+                const icon = menuBtn.querySelector('svg');
+                icon.innerHTML = '<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>';
+            }
+        });
+    </script>
+</body>
+</html>

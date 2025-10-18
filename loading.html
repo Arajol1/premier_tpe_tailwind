@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Connexion - Boutique en ligne</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 flex items-center justify-center min-h-screen">
+
+  <div class="bg-white shadow-2xl rounded-2xl w-full max-w-md p-8">
+    
+    <!-- Logo et titre -->
+    <div class="text-center mb-8">
+      <img src="https://cdn-icons-png.flaticon.com/512/891/891462.png" alt="Logo" class="w-16 mx-auto mb-3">
+      <h1 class="text-3xl font-bold text-gray-800">Bienvenue sur <span class="text-blue-600">Arajol Shop</span></h1>
+      <p class="text-gray-500 text-sm mt-2">Connectez-vous pour continuer vos achats</p>
+    </div>
+
+    <!-- Formulaire -->
+    <form class="space-y-6">
+      <!-- Email -->
+      <div>
+        <label for="email" class="block text-gray-600 mb-2">Adresse e-mail</label>
+        <input type="email" id="email" placeholder="exemple@mail.com" required
+          class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:outline-none">
+      </div>
+
+      <!-- Mot de passe -->
+      <div>
+        <label for="password" class="block text-gray-600 mb-2">Mot de passe</label>
+        <input type="password" id="password" placeholder="••••••••" required
+          class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:outline-none">
+      </div>
+
+      <!-- Options -->
+      <div class="flex items-center justify-between text-sm text-gray-500">
+        <label class="flex items-center gap-2">
+          <input type="checkbox" class="accent-blue-500"> Se souvenir de moi
+        </label>
+        <a href="#" class="text-blue-600 hover:underline">Mot de passe oublié ?</a>
+      </div>
+
+      <!-- Bouton -->
+      <button type="submit"
+        class="w-full bg-blue-600 hover:bg-blue-700 text-white font-semibold py-2 rounded-lg transition duration-200">
+        Se connecter
+      </button>
+    </form>
+
+    <!-- Ligne de séparation -->
+    <div class="my-6 flex items-center">
+      <hr class="flex-grow border-gray-300">
+      <span class="mx-3 text-gray-400 text-sm">ou</span>
+      <hr class="flex-grow border-gray-300">
+    </div>
+
+    <!-- Connexion via réseaux sociaux -->
+    <div class="flex justify-center gap-4">
+      <button class="flex items-center gap-2 border border-gray-300 rounded-lg px-4 py-2 hover:bg-gray-50 transition">
+        <img src="https://www.svgrepo.com/show/475656/google-color.svg" class="w-5" alt="Google"> Google
+      </button>
+    </div>
+
+    <!-- Lien vers inscription -->
+    <p class="text-center text-gray-600 text-sm mt-8">
+      Nouveau client ?
+      <a href="inscrire.html" class="text-blue-600 font-medium hover:underline">Créer un compte</a>
+    </p>
+
+  </div>
+
+</body>
+</html>
